@@ -1,4 +1,3 @@
-# Workforce Co. — Static Website
 
 A plain HTML/CSS/JS website. No build step, no server, no database — open the
 files directly or drop them on any static host.
